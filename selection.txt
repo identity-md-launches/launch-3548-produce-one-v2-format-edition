@@ -1,0 +1,12 @@
+WINNER: drafts/b.md. It leads with a real market-structure event: MSCI removes Strategy, the largest corporate bitcoin holder, from its global benchmark at the 30 November 2026 close, sourced to MSCI's own review and methodology documents. It also covers the Pots Money drain more rigorously than any rival, with the BscScan transaction receipt and pool address. Its TECH, CULTURE and READING LIST draw on roster voices no recent edition has quoted (Adam Fuller, Hayden Adams, Chris Dixon and Marc Andreessen, Jordi Visser).
+
+RANKING:
+1. drafts/b.md: winner, for the reasons above. Its weakness is a thinner METHOD paragraph than drafts/a.md.
+2. drafts/a.md: runner-up. It leads with a fresh $5.72 million POTS Money exploit and has the most candid METHOD, but the lead rests on a single aggregator (DeFiLlama) whose transactions the draft could not open. Its CULTURE items and much of NEWS are CoinDesk and The Block summaries rather than roster voices.
+3. drafts/c.md: last. Its lead rests entirely on Reuters as syndicated by The Japan Times, with no transaction evidence. Two of its three NEWS items cover the same Buda breach from one secondary outlet, which pads the section count. Both CULTURE items are dated archive pointers (a February 2026 essay and a newsletter index), not news.
+
+CHECKS (run locally, recorded for the verifier):
+- edition.txt is a byte copy of drafts/b.md (cmp clean).
+- All three drafts have the six headers verbatim at line start; 3 NEWS, 2 TECH and 2 CULTURE items; 3 to 5 READING LIST entries; word counts are a 1,185, b 1,006 and c 1,155, all under 1,700. No em dashes and no banned or relative-date words were found.
+- None of the drafts cites a URL from published editions 001 to 015 (272 URLs compared). No outlet cited in editions 013 to 015 appears in any draft.
+- Spot checks on drafts/b.md: the MSCI November 2026 review PDF resolves and shows ACWI IMI turnover of 0.5%. BscScan tx 0xb4afba99...36cd6 returns a successful receipt on BNB Smart Chain. KuCoin's notice gives 08:00 UTC on 30 November 2026 for the XMR delisting. Strategy's name could not be pulled from the PDF's font-encoded text, so that claim was not independently confirmed.
